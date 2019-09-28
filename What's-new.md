@@ -1,3 +1,7 @@
+# 28th September 2019
+The fonts on the LHS and RHS tab panels are now consistent. They used to be different size and font family
+The vertical scroll bars have been moved internally to the tab panels. Previously they would scroll off the tab header.
+
 # 16th September 2019
 Added validation of ingredients and staples when a new item is added or an existing one is edited
 If the item contains an invalid character, in this case an xml character (<,>,/,&,"), a warning is popped up.
