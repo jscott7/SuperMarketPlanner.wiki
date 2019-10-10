@@ -1,3 +1,6 @@
+# 10th October 2019
+* Added an SSL enabled version of the webserver. Note: Certificates will need to be created separately
+
 # 28th September 2019
 * The fonts on the LHS and RHS tab panels are now consistent. They used to be different size and font family.
 * The vertical scroll bars have been moved internally to the tab panels. Previously they would scroll off the tab header.
