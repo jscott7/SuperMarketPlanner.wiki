@@ -1,3 +1,6 @@
+# 28th October 2019 
+* Upgraded the project to .NET Core 3.0
+
 # 10th October 2019
 * Added an SSL enabled version of the webserver. Note: Certificates will need to be created separately
 
