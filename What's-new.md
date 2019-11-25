@@ -1,3 +1,7 @@
+# 25th November 2019
+* Add settings dialog to change server connection URL
+* Add alphabetical sort for staples
+
 # 28th October 2019 
 * Upgraded the project to .NET Core 3.0
 
