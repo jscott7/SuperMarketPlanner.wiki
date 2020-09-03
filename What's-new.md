@@ -1,3 +1,6 @@
+# 3rd September 2020
+* Removed unsightly border around Meals and Staples lists
+
 # 25th November 2019
 * Add settings dialog to change server connection URL
 * Add alphabetical sort for staples
